@@ -1,0 +1,25 @@
+name: Bug report
+description: Something in AutoRepro doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This project is archived.** Issues can't be opened here; this template is kept for forks."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: Job details
+      description: The bug report and target URL you submitted, the LLM provider, and the failing attempt's error type and log.
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, Docker version.
