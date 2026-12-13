@@ -1,5 +1,3 @@
-<!-- This repository is archived. Open pull requests on your fork. -->
-
 ## What changed and why
 
 ## How it was tested

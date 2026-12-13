@@ -2,9 +2,6 @@ name: Bug report
 description: Something in AutoRepro doesn't work as documented.
 labels: [bug]
 body:
-  - type: markdown
-    attributes:
-      value: "**This project is archived.** Issues can't be opened here; this template is kept for forks."
   - type: textarea
     id: what
     attributes:

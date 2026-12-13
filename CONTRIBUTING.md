@@ -1,8 +1,8 @@
 # Contributing
 
-> **This project is archived and no longer maintained.** The repository is read-only, so issues and pull requests can't be opened. You're welcome to fork it and continue the work there.
+Issues and pull requests are welcome. For anything larger than a small fix, open an issue first so the approach can be agreed before you write it.
 
-## Working on a fork
+## Development setup
 
 Setup, configuration and the full test instructions are in the [README](README.md). The short version, from `autorepro/`:
 

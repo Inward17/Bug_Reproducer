@@ -1,7 +1,5 @@
 # Accessibility
 
-> This project is archived and no longer maintained, so the issues below won't be fixed here.
-
 The web UI (`autorepro/static/`) was built to be usable with a keyboard and a screen reader, but it has **not been formally audited** against WCAG.
 
 ## What it does
@@ -18,4 +16,4 @@ The web UI (`autorepro/static/`) was built to be usable with a keyboard and a sc
 - Screenshot alt text comes from the file name (for example "Step 3 submit"); it can't describe what the page actually showed.
 - Colour contrast has only been checked by eye.
 
-If you fork the project and fix any of these, a short note in your fork's README helps the next person.
+Found another barrier? Open an issue describing what you tried, the assistive technology or browser you used, and what happened.
