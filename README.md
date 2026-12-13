@@ -811,4 +811,4 @@ git pull && docker compose -f docker-compose.prod.yml up -d --build
 
 ## License
 
-MIT
+[Apache License 2.0](LICENSE)
