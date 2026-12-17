@@ -2,6 +2,8 @@
 
 An independent review of the `Bug_Reproducer` repository (state of `main` at `76ea269`).
 
+> **Historical.** These reports describe the code as it was before the fixes they led to. Every verifiable finding is now fixed, and `verify_bugs.py` checks that in CI. For how the system works today, see [architecture](../architecture.md).
+
 | Report | What's inside |
 |---|---|
 | [01 — Project Analysis](01-project-analysis.md) | What the system is, architecture diagram, module map, request lifecycle, metrics, strengths, scorecard |
