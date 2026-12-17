@@ -1,6 +1,6 @@
 """Centralized LLM provider with automatic fallback chain.
 
-Fallback order: Anthropic → Google Gemini → Ollama (local).
+Fallback order: Bedrock → Anthropic → Google Gemini → Ollama (local).
 Set LLM_PROVIDER to a specific provider name to skip fallback,
 or set it to 'auto' to enable the full chain.
 """
@@ -96,7 +96,7 @@ def get_llm(temperature: float = 0):
     When LLM_PROVIDER is set to a specific provider ('ollama', 'anthropic', etc.),
     that provider is used directly with no fallback — preserving backwards compatibility.
 
-    When LLM_PROVIDER is 'auto', tries: Anthropic → Google Gemini → Ollama.
+    When LLM_PROVIDER is 'auto', tries: Bedrock → Anthropic → Google Gemini → Ollama.
     Each provider is probed with a tiny request; on failure, the next is tried.
     Successful instances are cached for the lifetime of the process.
     """
